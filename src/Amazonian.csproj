@@ -39,6 +39,6 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Autofac" Version="9.3.5" />
-    <PackageReference Include="Pegh" Version="2.0.2693.502" />
+    <PackageReference Include="Pegh" Version="2.0.2694.1195" />
   </ItemGroup>
 </Project>
